@@ -811,6 +811,15 @@ const mods = [
         },
         "working": true,
         "versions": [ "1.8.9" ]
+    },
+    {
+        "name": "Skeleton AI Backport",
+        "links": {
+            "curseforge": "https://www.curseforge.com/minecraft/mc-mods/skeleton-ai-backport",
+            "modrinth": "https://modrinth.com/mod/skeleton-ai-backport",
+        },
+        "working": true,
+        "versions": [ "1.7.10", "1.6.4" ]
     }
 ];
 
