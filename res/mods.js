@@ -820,6 +820,15 @@ const mods = [
         },
         "working": true,
         "versions": [ "1.7.10", "1.6.4" ]
+    },
+    {
+        "name": "Dragon Fireball Backport",
+        "links": {
+            "curseforge": "https://www.curseforge.com/minecraft/mc-mods/dragon-fireball-backport",
+            "modrinth": "https://modrinth.com/mod/dragon-fireball-backport",
+        },
+        "working": true,
+        "versions": [ "1.6.4" ]
     }
 ];
 
