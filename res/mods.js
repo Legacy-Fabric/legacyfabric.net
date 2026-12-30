@@ -763,7 +763,7 @@ const mods = [
     {
         "name": "UnblockBannedServers",
         "links": {
-            "github": "https://github.com/nomadanarchy/UnblockBannedServers",
+            "github": "https://github.com/Pendonym/UnblockBannedServers",
             "curseforge": "https://www.curseforge.com/minecraft/mc-mods/unblockbannedservers",
             "modrinth": "https://modrinth.com/mod/unblockbannedservers",
         },
